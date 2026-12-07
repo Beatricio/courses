@@ -1,0 +1,6 @@
+LISTE DE COURSES (PWA) - version "cache d'abord"
+
+Cette version lit toujours les fichiers enregistrés sur le téléphone avant d'aller sur internet.
+Elle continue donc de s'ouvrir même si le site d'hébergement est supprimé après l'installation.
+
+Si tu modifies index.html plus tard : change "courses-v3" dans sw.js (ex. courses-v4), sinon les téléphones gardent l'ancienne version.
